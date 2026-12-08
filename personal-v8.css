@@ -29,3 +29,7 @@ html[data-theme=light]{--radius:28px;--line:#e2e4e9}
  .page-head h1{font-size:clamp(34px,9vw,48px)}.page-head p{font-size:16px}.v8-professional .section{margin-top:28px}
 }
 @media(max-width:350px){.journey,.resume{grid-template-columns:1fr}.journey .v8-copy,.resume .v8-copy{padding:20px}.study-visual{margin:0 17px 17px}.paper-visual{height:160px}.paper-visual img{width:62%;left:18%;top:9px}.footer-v8{grid-template-columns:repeat(2,minmax(0,1fr))}.intro-actions .button{font-size:12px;padding-inline:12px}}
+
+/* V8.4: personal projects share the existing grid; keep one-column mobile layout */
+@media (min-width:761px) and (max-width:1000px){.v8-work>.project:last-child{grid-column:span 2}}
+.resume-body li a{ text-decoration:underline; text-underline-offset:3px;}

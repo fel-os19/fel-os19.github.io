@@ -1,11 +1,11 @@
-# FEL-OS19 / V8.3 — Personal Space
+# FEL-OS19 / V8.4 — Personal Space
 
 Portafolio estático bilingüe, exclusivamente claro. Inspiración visual editorial, diseño y código propios. Conserva el CV y certificados de V7.3. No requiere Node, npm ni dependencias de compilación.
 
 ## Publicación
 1. Extraer el ZIP en una carpeta nueva. Subir **los archivos interiores** a la raíz del repositorio `fel-os19.github.io`, reemplazando los existentes. No subir el ZIP ni añadir sufijos a los nombres.
 2. Commit en `main`. GitHub Pages: Deploy from a branch → main → / (root). Mantener la configuración existente.
-3. Comprobar el despliegue en Actions y abrir https://fel-os19.github.io/?v=8.3. El pie de página indica V8.3.
+3. Comprobar el despliegue en Actions y abrir https://fel-os19.github.io/?v=8.4. El pie de página indica V8.4.
 
 ## Estructura
 - index.html / en.html: portada estática con JavaScript ligero para contacto, navegación y proyectos seleccionados.
@@ -18,7 +18,7 @@ Portafolio estático bilingüe, exclusivamente claro. Inspiración visual editor
 
 Para desarrollo local: `python -m http.server 8000` en esta carpeta, abrir http://localhost:8000. Los recursos locales funcionan sin backend; la lista de repositorios usa la API pública de GitHub si está disponible.
 
-Las ilustraciones de proyecto son conceptuales. No se incluyen fotografías personales ni correo público no confirmado. El laboratorio ofrece demostraciones educativas. Los CV originales se conservan. No se reutiliza código de Braydon Coyer.
+Las ilustraciones de proyecto son conceptuales. No se incluyen fotografías personales ni correo público no confirmado. El laboratorio ofrece demostraciones educativas. Los CV se actualizan en V8.4. No se reutiliza código de Braydon Coyer.
 
 ## V8.2 — Contacto
 El formulario bilingüe usa el endpoint público https://formspree.io/f/xppdkjlj. El correo receptor se administra en Formspree; no es necesario incluirlo en el código. Comprueba que tu cuenta y correo de destino estén verificados y realiza un envío real desde el sitio publicado. Las pruebas locales simulan las respuestas del servidor; no se enviaron mensajes reales.
@@ -27,3 +27,6 @@ Para una actualización limpia: clona el repositorio, respalda la rama actual, r
 
 ## V8.3 — Mobile
 Navegación móvil desplegable accesible, retícula y tipografía editorial, tarjetas de una columna, controles táctiles y formulario con fuentes de 16 px. No cambia el diseño de escritorio ni el endpoint de Formspree.
+
+## V8.4 — Proyectos y currículum (diciembre 2026)
+CV académico bilingüe, PDF y vista previa sincronizados, proyectos Gmeria y FEL-OS19, actualización de sistemas operativos y variantes de matroides. Gmeria está en desarrollo con pruebas restringidas; no se publica su repositorio privado ni credenciales. Las imágenes nuevas son ilustraciones conceptuales. La interfaz clara, el laboratorio independiente y el endpoint de contacto se conservan. La formación prevista se omite del perfil hasta confirmar el ingreso.
