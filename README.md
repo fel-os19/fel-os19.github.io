@@ -1,11 +1,11 @@
-# FEL-OS19 / V8.4 — Personal Space
+# FEL-OS19 / V9.0 — Personal Space
 
 Portafolio estático bilingüe, exclusivamente claro. Inspiración visual editorial, diseño y código propios. Conserva el CV y certificados de V7.3. No requiere Node, npm ni dependencias de compilación.
 
 ## Publicación
 1. Extraer el ZIP en una carpeta nueva. Subir **los archivos interiores** a la raíz del repositorio `fel-os19.github.io`, reemplazando los existentes. No subir el ZIP ni añadir sufijos a los nombres.
 2. Commit en `main`. GitHub Pages: Deploy from a branch → main → / (root). Mantener la configuración existente.
-3. Comprobar el despliegue en Actions y abrir https://fel-os19.github.io/?v=8.4. El pie de página indica V8.4.
+3. Comprobar el despliegue en Actions y abrir https://fel-os19.github.io/?v=9.0. El pie de página indica V9.0.
 
 ## Estructura
 - index.html / en.html: portada estática con JavaScript ligero para contacto, navegación y proyectos seleccionados.
@@ -30,3 +30,6 @@ Navegación móvil desplegable accesible, retícula y tipografía editorial, tar
 
 ## V8.4 — Proyectos y currículum (diciembre 2026)
 CV académico bilingüe, PDF y vista previa sincronizados, proyectos Gmeria y FEL-OS19, actualización de sistemas operativos y variantes de matroides. Gmeria está en desarrollo con pruebas restringidas; no se publica su repositorio privado ni credenciales. Las imágenes nuevas son ilustraciones conceptuales. La interfaz clara, el laboratorio independiente y el endpoint de contacto se conservan. La formación prevista se omite del perfil hasta confirmar el ingreso.
+
+## V9.0 — Professional refinement
+Portada orientada a proyectos, fichas destacadas, datos estructurados, metadatos sociales, controles táctiles y foco visible. Conserva PDFs y diplomas originales. No se declara cumplimiento WCAG ni métricas de rendimiento sin auditoría completa. Antes de publicar, revisar los cambios, eliminar únicamente duplicados identificados y confirmar el despliegue. Verificar Formspree y enlaces externos de Coursera en producción.
